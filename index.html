@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detective de Resúmenes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Detective de Resúmenes</h1>
+        <!-- Pantalla de inicio -->
+        <div id="startScreen">
+            <p>Adivina la historia a partir del resumen que se muestra.</p>
+            <button id="startButton">Comenzar</button>
+        </div>
+
+        <!-- Área de juego -->
+        <div id="game" class="hidden">
+            <div id="questionCounter"></div>
+            <p id="summary"></p>
+            <div id="options" class="options"></div>
+            <p id="feedback" class="feedback"></p>
+            <button id="nextButton" class="hidden">Siguiente</button>
+        </div>
+
+        <!-- Pantalla de resultados -->
+        <div id="resultScreen" class="hidden">
+            <p id="resultMessage"></p>
+            <button id="restartButton">Reiniciar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
